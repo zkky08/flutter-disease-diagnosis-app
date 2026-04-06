@@ -1,16 +1,28 @@
-# uts_flutter
+# Flutter Disease Diagnosis App
 
-A new Flutter project.
+A mobile application built using Flutter that helps users identify possible diseases based on symptoms input.
 
-## Getting Started
+## 🚀 Features
+- Input gejala (symptom input)
+- Menampilkan hasil diagnosa
+- Riwayat diagnosa pengguna
+- Navigasi antar halaman yang terstruktur
 
-This project is a starting point for a Flutter application.
+## 🛠 Tech Stack
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## 👨‍💻 My Role
+- Main developer responsible for full coding implementation
+- Developed multiple UI screens (input, result, history)
+- Implemented diagnosis logic based on user input
+- Managed navigation and app flow using main.dart
+- Integrated UI with existing project structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📱 Screens
+- Halaman Input Gejala
+- Halaman Hasil Diagnosa
+- Halaman Riwayat
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📌 Notes
+This project was developed as part of an academic assignment. The main focus was on UI development, navigation, and application logic implementation using Flutter.
